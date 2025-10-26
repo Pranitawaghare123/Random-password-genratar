@@ -1,0 +1,234 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgb(74, 102, 78);
+}
+
+.main{
+    position: absolute;
+    top:30%;
+    left: 10%;
+
+}
+.first-heading{
+    color: white;
+    font-size: 45px;
+    font-weight: 700;
+}
+.second-heading{
+     color: rgb(24, 36, 26);
+    font-size: 40px;
+    font-weight: 700;
+    margin-top: 10px;
+
+}
+hr{
+    font-size: 20px;
+    width: 100%;
+    margin-bottom: 30px;
+    background-color: rgb(24, 36, 26);
+    border: none;
+    outline: none;
+    height: 2.5px;
+}
+.input-filed{
+    height: 6vh;
+    width: 20vw;
+    background-color: rgb(255, 255, 255);
+    padding-left: 20px;
+    border-radius: 14px;
+    border: solid gray 1px
+}
+#input-filed2{
+    padding: 6px;
+    margin-top: 5px;
+    border: none;
+    outline: none;
+    font-size: 20px;
+    
+}
+.button-div{
+    margin-top: 20px;
+    background-color: rgb(19, 70, 54);;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 15vw;
+    border-radius: 10px;
+}
+.button-div i{
+    color: white;
+    font-size: 20px;
+    margin-left: 10px;
+}
+.button-div button{
+    color: white;
+    background-color:rgb(19, 70, 54);
+    font-size: 18px;
+    border: none;
+    outline: none;
+}
+@media only screen and (max-width :1450px){
+
+hr{
+    font-size: 20px;
+}
+.input-filed{
+    height: 8vh;
+}
+#input-filed2{
+    font-size: 19px;
+}
+.button-div{
+ 
+    width: 18vw;
+
+}
+.button-div i{
+    font-size: 18px;
+}
+.button-div button{
+    font-size: 18px;
+}
+}
+@media only screen and (max-width:1120px){
+    .button-div{
+    width: 20vw;
+}
+.button-div i{
+    font-size: 16px;
+}
+.button-div button{
+    font-size: 16px;
+}
+}
+
+@media only screen and (max-width:880px){
+    .button-div{
+    width: 24vw;
+}
+.button-div i{
+    font-size: 14px;
+}
+.button-div button{
+    font-size: 14px;
+}
+}
+
+@media only screen and (max-width :700px){
+  .main{
+    left: 13%;
+}
+.first-heading{
+    font-size: 35px;
+}
+.second-heading{
+    font-size: 30px;
+  
+}
+.input-filed{
+    height: 6vh;
+    width: 30vw;
+    
+}
+#input-filed2{
+    padding: 3px;
+    margin-top: 2px;
+    font-size: 16px;
+    
+}
+.button-div{
+    width: 35vw;
+}
+.button-div i{
+    font-size: 14px;
+}
+.button-div button{
+    font-size: 14px;
+    
+}
+}
+
+@media only screen and (max-width :460px){
+  .main{
+    left: 20%;
+}
+.first-heading{
+    font-size: 30px;
+}
+.second-heading{
+    font-size: 25px;
+  
+}
+.input-filed{
+    height: 5vh;
+    width: 40vw;
+    
+}
+#input-filed2{
+    padding: 3px;
+    margin-top: 2px;
+    font-size: 14px;
+    
+}
+.button-div{
+    width: 40vw;
+}
+.button-div i{
+    font-size: 12px;
+}
+.button-div button{
+    font-size: 12px;
+    
+}
+}
+@media only screen and (max-width : 330px){
+ .button-div{
+    width: 50vw;
+}
+.button-div i{
+    font-size: 10px;
+}
+.button-div button{
+    font-size: 12px;
+    
+}   
+}
+
+@media only screen and (max-width :260px){
+  .main{
+    left: 13%;
+}
+.first-heading{
+    font-size: 25px;
+}
+.second-heading{
+    font-size: 20px;
+  
+}
+.input-filed{
+    height: 6vh;
+    width: 46vw;
+    
+}
+#input-filed2{
+    padding: 3px;
+    margin-top: 3px;
+    font-size: 12px;
+    
+}
+.button-div{
+    width: 65vw;
+}
+.button-div i{
+    font-size: 10px;
+}
+.button-div button{
+    font-size: 11px;
+    
+}
+}
